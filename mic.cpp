@@ -1,3 +1,13 @@
+// c++ assignment 
+//difference btwn float and double
+//A float  is less accurate than a double and it has 4 bytes in memeory
+//A double is more accurate than a float and it has 8bytes in memeory
+
+
+
+
+// A c++ mimic friend program on attributes
+
 #include <iostream>
 using namespace std;
 
